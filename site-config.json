@@ -1,18 +1,17 @@
 {
   "shopName": "Green World Banquet & Party Plot",
   "slug": "green-world-banquet-party-plot",
-  "preset": "banquet-hall",
-  "template": "venue-hospitality",
   "tagline": "A special location for making your occasions unforgettable",
   "city": "Halol, Gujarat",
-  "address": "Halol Bypass Rd, Halol, Gujarat 389350",
+  "landmark": "Near Pavagadh Temple",
+  "address": "Near Pavagadh Temple, Halol Bypass Rd, Halol, Gujarat 389350",
   "storeTimings": "Mon-Sun: 10AM - 9PM",
   "whatsappNumber": "919537779767",
   "phoneDisplay": "+91 95377 79767",
   "email": "",
   "instagramHandle": "@greenworld_banquet",
   "instagramUrl": "https://www.instagram.com/greenworld_banquet/",
-  "logoUrl": "./logo.png",
+  "logoUrl": "./images/logo.jpeg",
   "colors": {
     "primary": "#14532D",
     "primaryDark": "#0D361D",
@@ -23,11 +22,5 @@
     "accent": "#D4AF37",
     "accentLight": "#E3CB7D",
     "accentDark": "#A5892B"
-  },
-  "sanity": {
-    "projectId": "9iweb1lb",
-    "dataset": "production",
-    "apiVersion": "2024-05-01"
-  },
-  "web3formsKey": ""
+  }
 }
