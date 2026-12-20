@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth overflow-x-hidden">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -91,6 +91,20 @@
     .card-zoom:hover img {
       transform: scale(1.03);
     }
+    html, body {
+      overflow-x: clip;
+    }
+    @media (max-width: 639px) {
+      html {
+        scroll-snap-type: y mandatory;
+        scroll-padding-top: 4rem;
+      }
+      .mobile-snap {
+        scroll-snap-align: start;
+        scroll-snap-stop: always;
+        scroll-margin-top: 4rem;
+      }
+    }
     ::-webkit-scrollbar {
       width: 8px;
     }
@@ -103,7 +117,7 @@
     }
   </style>
 </head>
-<body class="font-sans antialiased selection:bg-plum selection:text-white overflow-x-hidden">
+<body class="font-sans antialiased selection:bg-plum selection:text-white">
 
   <!-- Navigation (Single Header CTA Button) -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-plum/10 shadow-sm">
@@ -167,7 +181,7 @@
   </header>
 
   <!-- Full-Width HD Hero Slideshow (Full-screen on mobile, uncropped on desktop) -->
-  <section class="bg-lavender-50 border-b border-plum/10 flex flex-col h-[calc(100svh-4rem)] sm:block sm:h-auto">
+  <section class="mobile-snap bg-lavender-50 border-b border-plum/10 flex flex-col h-[calc(100svh-4rem)] sm:block sm:h-auto">
     <div class="relative w-full flex-1 min-h-[280px] sm:flex-none sm:h-[62vh] lg:h-[73vh] sm:min-h-[380px] max-h-[720px] overflow-hidden bg-lavender-100" id="heroSlideshow">
       <img
         src="./images/Banquest%20Entrance.png"
@@ -221,7 +235,7 @@
 
   <!-- Our Spaces Section (2 Spaces: Alternating Split Slideshow + Details Alongside) -->
   <section id="spaces" class="pt-0 pb-16 sm:py-20 max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-12">
-    <div class="text-center max-w-3xl mx-auto min-h-[calc(100svh-4rem)] flex flex-col items-center justify-center mb-4 sm:min-h-0 sm:block sm:mb-14">
+    <div class="mobile-snap text-center max-w-3xl mx-auto min-h-[calc(100svh-4rem)] flex flex-col items-center justify-center mb-4 sm:min-h-0 sm:block sm:mb-14">
       <div class="inline-flex items-center gap-3 mb-2">
         <span class="h-px w-8 bg-gold/70"></span>
         <span class="text-xs uppercase tracking-[0.28em] text-plum-light font-bold">Our Spaces</span>
@@ -259,7 +273,7 @@
   </section>
 
   <!-- Photos & Video Tours Section (Clean HD Media + Info Below) -->
-  <section id="gallery" class="py-16 sm:py-20 border-t border-plum/10 bg-lavender-50/70">
+  <section id="gallery" class="mobile-snap py-16 sm:py-20 border-t border-plum/10 bg-lavender-50/70">
     <div class="max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-12">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
         <div>
@@ -288,7 +302,7 @@
   </section>
 
   <!-- Amenities & Important Venue Details -->
-  <section id="amenities" class="py-16 sm:py-20 max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-12">
+  <section id="amenities" class="mobile-snap py-16 sm:py-20 max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-12">
     <div class="max-w-4xl mb-10">
       <span class="text-xs uppercase tracking-[0.25em] text-plum-light font-bold">Facilities &amp; Details</span>
       <h2 class="font-serif text-3xl sm:text-5xl font-bold text-plum mt-1.5">Everything You Need for a Seamless Event</h2>
@@ -377,7 +391,7 @@
   </section>
 
   <!-- Location & Contact Section -->
-  <section id="visit" class="py-16 sm:py-20 bg-plum-dark text-white">
+  <section id="visit" class="mobile-snap py-16 sm:py-20 bg-plum-dark text-white">
     <div class="max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-12">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
         <div class="lg:col-span-5 flex flex-col justify-between gap-6">
@@ -720,7 +734,7 @@
         `).join('');
 
         return `
-          <article id="space-${escapeHtml(v.id)}" class="scroll-mt-20 grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-8 lg:gap-12 items-center ${idx > 0 ? 'pt-12 sm:pt-14 border-t border-plum/10' : ''}">
+          <article id="space-${escapeHtml(v.id)}" class="mobile-snap scroll-mt-20 grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-8 lg:gap-12 items-center ${idx > 0 ? 'pt-12 sm:pt-14 border-t border-plum/10' : ''}">
             <!-- Mobile-only Heading Above Image -->
             <div class="lg:hidden order-1 min-w-0">
               <div class="flex items-center gap-3 mb-2">
